@@ -1,0 +1,6 @@
+{
+  "name": "StudyTube",
+  "description": "An essential study companion that receives shared YouTube video links, lets students play them in a dark-themed player, capture key video frames, add study notes, chat with a hybrid on-device/cloud AI assistant about the content, and compile captured frames into a PDF study guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

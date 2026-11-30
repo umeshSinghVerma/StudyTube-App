@@ -1,0 +1,90 @@
+# ─────────────────────────────────────────────────────────────────────
+# Gradle / Android build artefacts
+# ─────────────────────────────────────────────────────────────────────
+*.iml
+.gradle/
+.kotlin/
+/build/
+/captures/
+/app/build/
+/app/release/
+/app/debug/
+.externalNativeBuild/
+.cxx/
+
+# ─────────────────────────────────────────────────────────────────────
+# IDE
+# ─────────────────────────────────────────────────────────────────────
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetDropDown.xml
+.idea/deploymentTargetSelector.xml
+.idea/misc.xml
+.idea/gradle.xml
+.idea/compiler.xml
+.idea/*.iml
+.idea/.name
+.vscode/
+
+# ─────────────────────────────────────────────────────────────────────
+# OS
+# ─────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─────────────────────────────────────────────────────────────────────
+# Local config — contains absolute SDK path, user-specific
+# ─────────────────────────────────────────────────────────────────────
+/local.properties
+local.properties
+
+# ─────────────────────────────────────────────────────────────────────
+# SECRETS — anything matching these patterns MUST NOT ship to a public
+# repo. If you ever accidentally commit one, rotate the secret before
+# reverting the commit (anyone who cloned has it forever).
+# ─────────────────────────────────────────────────────────────────────
+
+# Env files (Secrets Gradle Plugin reads .env; .env.example is a
+# PLACEHOLDER template committed to the repo).
+.env
+.env.*
+!.env.example
+
+# Firebase config — ties the repo to a specific Firebase project. Users
+# forking against their own Firebase project need their own download.
+google-services.json
+app/google-services.json
+
+# Firebase CLI / service accounts
+.firebase/
+.firebaserc
+firebase-adminsdk-*.json
+*-firebase-adminsdk-*.json
+service-account*.json
+
+# Android signing keys — THESE ARE THE MOST CRITICAL. Losing control of
+# an upload-signing key means losing the ability to publish updates to
+# your Play Store listing. NEVER commit.
+*.jks
+*.keystore
+debug.keystore
+release.keystore
+my-upload-key.jks
+keystore.properties
+signing.properties
+upload-keystore.properties
+
+# Generic PEM/keys — belt and braces for anything that sneaks in
+*.pem
+*.p12
+*.pfx
+*.der
+*.key
+
+# Play Store API service account for uploads via CI
+play-store-*.json
+pc-api-*.json

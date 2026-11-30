@@ -1,0 +1,12 @@
+# Module-level ignores. The root .gitignore already covers most cases
+# — these are just belt-and-braces for anything that lands in app/
+# specifically.
+/build
+/release
+/debug
+google-services.json
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example

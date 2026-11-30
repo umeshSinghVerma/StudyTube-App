@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive-icon foreground: the white Lucide file-text mark centered
+  on the 108dp canvas, sized to sit inside the 72dp safe zone so it
+  stays fully visible on circular launchers.
+
+  Drawn as a VectorDrawable rather than a PNG so it stays crisp at
+  every density and renders the same shape as the website's icon.tsx
+  (same Lucide "file-text" path, same stroke style).
+
+  Geometry: Lucide's source icon lives on a 24×24 grid. We center on
+  (54,54) and scale 24→52 (2.1667×), then translate so the icon's
+  (12,12) center lands at the canvas center.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="28"
+        android:translateY="28"
+        android:scaleX="2.1667"
+        android:scaleY="2.1667">
+        <!-- Document outline with folded corner.
+             Original Lucide path:
+               M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z -->
+        <path
+            android:pathData="M14,2 L6,2 A2,2 0 0 0 4,4 L4,20 A2,2 0 0 0 6,22 L18,22 A2,2 0 0 0 20,20 L20,8 Z"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <!-- Folded corner polyline: 14,2 → 14,8 → 20,8 -->
+        <path
+            android:pathData="M14,2 L14,8 L20,8"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <!-- Text line 1 (16,13 → 8,13) -->
+        <path
+            android:pathData="M16,13 L8,13"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round" />
+        <!-- Text line 2 (16,17 → 8,17) -->
+        <path
+            android:pathData="M16,17 L8,17"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round" />
+        <!-- Short tick (10,9 → 8,9) matching Lucide's polyline -->
+        <path
+            android:pathData="M10,9 L8,9"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>
