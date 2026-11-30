@@ -25,9 +25,9 @@ follow you across devices.
 
 | Surface | What it does | Repo |
 |---|---|---|
-| 🌐 **Web app** | Full-screen study mode: side-by-side player + notes + AI chat + PDF export | [`Studytube`](../Studytube) |
-| 🧩 **Chrome extension** | Quick capture button inside YouTube, floating note panel | [`Studytube-Extension`](../Studytube-Extension) |
-| 📱 **Android app** (this repo) | Share a video from any app → watch + capture + hybrid AI chat → export PDF | `./StudyTube-App` |
+| 🌐 **Web app** | Full-screen study mode: side-by-side player + notes + AI chat + PDF export | [Live demo](https://studytube-beta.vercel.app) · [Source](https://github.com/umeshSinghVerma/Studytube) |
+| 🧩 **Chrome extension** | Quick capture button inside YouTube, floating note panel | [Install from Chrome Web Store](https://chromewebstore.google.com/detail/studytube/ahfimhcgkfkejfldhgcbainonpmngnph) · [Source](https://github.com/umeshSinghVerma/Studytube-Extension) |
+| 📱 **Android app** (this repo) | Share a video from any app → watch + capture + hybrid AI chat → export PDF | [Source](https://github.com/umeshSinghVerma/StudyTube-Testing-App) |
 
 ---
 
@@ -94,75 +94,6 @@ which routes between:
 leave the phone. On everything else, the cloud fallback is seamless —
 the user sees exactly the same chat UI, just a different source tag in
 the logs.
-
----
-
-## 📺 Demo
-
-> 💡 **Recording placeholder** — drop your GIF/screenshot asset URLs
-> below to replace the placeholders. Upload MP4s/GIFs by dragging them
-> into any GitHub issue; use the resulting `user-attachments` URL.
-
-### Share-to-StudyTube from any app
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://via.placeholder.com/400x800?text=Share+from+YouTube+to+StudyTube" width="100%"/>
-      <br/><em>Share any YouTube link — StudyTube appears in the share sheet.</em>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://via.placeholder.com/400x800?text=Distraction-free+player" width="100%"/>
-      <br/><em>Distraction-free dark player — no sidebar, no autoplay trap.</em>
-    </td>
-  </tr>
-</table>
-
-### Capture frames + add notes
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://via.placeholder.com/400x800?text=Frame+capture+button" width="100%"/>
-      <br/><em>Tap to snapshot the current frame with auto-timestamp.</em>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://via.placeholder.com/400x800?text=Notes+list" width="100%"/>
-      <br/><em>All your captures, sorted by timestamp, with inline notes.</em>
-    </td>
-  </tr>
-</table>
-
-### Hybrid-AI chat tab
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://via.placeholder.com/400x800?text=Chat+tab+-+on-device+Nano" width="100%"/>
-      <br/><em>On Android 15 QPR2+ with AICore — on-device Nano, no internet needed.</em>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://via.placeholder.com/400x800?text=Chat+tab+-+cloud+fallback" width="100%"/>
-      <br/><em>Everywhere else — seamless cloud fallback via Firebase AI Logic.</em>
-    </td>
-  </tr>
-</table>
-
-### PDF export
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://via.placeholder.com/700x400?text=PDF+study+guide+export" width="100%"/>
-      <br/><em>Cover + one page per capture + review sheet, all exported locally.</em>
-    </td>
-  </tr>
-</table>
-
-### 🎥 Full walkthrough video
-
-> **TODO**: Drop a 60–90s screen recording here — link to Loom / YouTube
-> / GitHub video attachment.
 
 ---
 
@@ -482,7 +413,7 @@ Everything in the committed repo is **safe to publish publicly**:
 
 ## 🎬 For hackathon judges
 
-See the shared demo guide: **[`../Studytube/DEMO.md`](../Studytube/DEMO.md)**
+See the shared demo guide: **[DEMO.md in the web app repo](https://github.com/umeshSinghVerma/Studytube/blob/main/DEMO.md)**
 — contains the pitch, 2-minute demo script, judging talking points, and
 recording checklist.
 
@@ -499,8 +430,8 @@ licensing to be determined.
 
 **Built with ❤️ for students who learn from YouTube.**
 
-[🌐 Web app](../Studytube) ·
-[🧩 Chrome extension](../Studytube-Extension) ·
-[📱 Android repo](https://github.com/umeshSinghVerma/StudyTube-Testing-App)
+[🌐 Live demo](https://studytube-beta.vercel.app) ·
+[🧩 Chrome Web Store](https://chromewebstore.google.com/detail/studytube/ahfimhcgkfkejfldhgcbainonpmngnph) ·
+[📱 Android source](https://github.com/umeshSinghVerma/StudyTube-Testing-App)
 
 </div>
